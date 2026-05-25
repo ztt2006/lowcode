@@ -1,0 +1,53 @@
+# 1. 系统/IDE 自动生成的文件
+.DS_Store
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.swp
+*.swo
+
+# 2. 构建输出目录
+target/
+build/
+dist/
+bin/
+*.class
+*.jar
+*.war
+*.ear
+
+# 3. 日志文件
+logs/
+*.log
+*.log.*
+
+# 4. 临时/配置文件
+*.tmp
+*.bak
+*.cache
+*.local
+application-local.yml
+application-dev.yml
+*.env
+
+# 5. 数据库相关
+*.sql
+*.db
+*.sqlite
+
+# 6. Docker 相关（你正在用）
+docker-data/
+docker volumes/
+*.tar.gz
+
+# 7. 依赖目录
+node_modules/
+vendor/
+.m2/
+
+# 8. 其他不需要提交的文件
+*.pid
+*.orig
+*.rej
